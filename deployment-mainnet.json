@@ -1,0 +1,8 @@
+{
+  "network": "mainnet",
+  "contractAddress": "0x3d6a57ba5caa695e658c76bcd327d0c399f8681a",
+  "transactionHash": "0x88b62c10bdb317d8bb962b0a269371bfeb7b59da86789a66852ba79e3896ec2b",
+  "deployerAddress": "0x2a13d26a3EFF803909342D656d73e1Dd07987459",
+  "gasUsed": "493093",
+  "deployedAt": "2025-11-18T23:16:40.827Z"
+}

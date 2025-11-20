@@ -1,0 +1,8 @@
+{
+  "network": "testnet",
+  "contractAddress": "0x2801adee561785d3672e118ff8b13173244071de",
+  "transactionHash": "0x8fbe40b4bcf45c227ef5cb94656e56b6b19f612a961dc73844490437248b0f94",
+  "deployerAddress": "0x2a13d26a3EFF803909342D656d73e1Dd07987459",
+  "gasUsed": "493093",
+  "deployedAt": "2025-11-18T12:22:17.592Z"
+}
